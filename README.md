@@ -1,6 +1,6 @@
 # FeedForward – AI-Powered Surplus Food Distribution Platform
 
-**Live Demo:** feed-forward-h5s48zvjy-veera19.vercel.app
+**Live Demo:** https://feed-forward-h5s48zvjy-veera19.vercel.app
 
 **GitHub Repository:** https://github.com/Veerareddy29/Feed-Forward
 
